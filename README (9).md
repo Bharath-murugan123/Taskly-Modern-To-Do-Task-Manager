@@ -13,11 +13,6 @@
 - **No. of Weeks:** 4 Weeks
 - **Project Name:** Taskly – Modern To-Do Task Manager
 
-## Team & Credits
-
-Taskly is a team project. The original base application was created by **Aswini**
-([aswini-net/Taskly-Modern-To-Do-Task-Manager](https://github.com/aswini-net/Taskly-Modern-To-Do-Task-Manager)).
-This version extends it with additional features, extra styling and bug fixes by **BHARATH M** (see [Features](#features)).
 
 ## Project Overview
 
