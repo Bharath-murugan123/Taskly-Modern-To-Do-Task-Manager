@@ -173,7 +173,7 @@ It was developed as part of the **CODTECH IT SOLUTIONS PRIVATE LIMITED – Front
 
 ---
 
-**Developed by BHARATH M** (original base project by Aswini)
+**Developed by BHARATH M**
 
 **Intern ID:** CIS100  
 **Organization:** CODTECH IT SOLUTIONS PRIVATE LIMITED  
